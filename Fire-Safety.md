@@ -1,0 +1,1 @@
+Details about the fire safety features will be explained here
