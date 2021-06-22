@@ -1,0 +1,1 @@
+Details about the CoLAB V2 Housing will be explained here
