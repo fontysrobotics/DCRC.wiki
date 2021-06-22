@@ -1,1 +1,1 @@
-Details about the Blackboard will be explained here
+Details about the Blackboard will be explained and referenced here
