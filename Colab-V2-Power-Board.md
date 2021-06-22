@@ -1,0 +1,1 @@
+Details about the CoLAB V2 power board will be explained here
