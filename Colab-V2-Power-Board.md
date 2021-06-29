@@ -1,8 +1,3 @@
-Details about the CoLAB V2 power board will be explained here
-
-
-
-
 The CoLAB should be compatible with all kinds of AGV's, not all AGV's will have the same output voltage and not all will have a proper voltage regulation. The Raspberry Pi that is running inside the CoLAB needs a regulated 5V to work. For safety and ease of use a backup battery will also be added in the CoLAB case to let the CoLAB run even when the AGV's battery has run out of charge.
 To accommodate for these requirements a Printed Circuit Board (PCB) was designed in the [previous CoLAB project](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Power-Distribution-Board).
 
