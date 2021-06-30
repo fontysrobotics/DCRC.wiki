@@ -5,12 +5,17 @@ To accommodate for these requirements a Printed Circuit Board (PCB) was designed
 
 
 # The old design
-This PCB consists of three main parts, a DC-DC step-down converter, a battery charger and a power selection IC. These three IC's will be combined to get a related 5V output with a battery backup.
+This PCB consists of three main parts, a DC-DC step-down converter, a battery charger and a power selection IC. These three IC's will be combined to get a regulated 5V output with a battery backup.
 
 ### DC-DC step-down converter
 AGV's vary in the voltage they provide for external devices, so this should be converted into a standard voltage that the CoLAB can work with, this concludes in 5V. Since most AGV's have either an output of 5, 12 or 24 volts, the input should be able to handle at least a range of 5-24V. For this feature, the LM2596 IC was chosen to step the voltage down to 5V and allows for a maximum of 3A, this IC has a feedback loop that allows for a self-adjusting output which should stay at 5V in this case. The figure below shows the schematic for this part of the PCB.
 
 ![DC-DC converter schematic](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/raw/main/Wiki_Images/picture1.PNG)
+
+### Battery charger
+In case the AGV turns off or the power connection to the CoLAB is broken, the CoLAB should still be active to let the rest know it can not receive tasks anymore. For this purpose, a backup battery is placed in the CoLAB, and this battery should, of course, be charged for it to be of any use. The batteries that are used are NiMH batteries, these batteries are widely available, easy and safe to use and have a high cycle count before they break down. For the charging of the batteries, another IC is placed on the PCB, the [LTC4060](https://pdf1.alldatasheet.com/datasheet-pdf/download/293062/LINER/LTC4060.html). This IC is designed to charge up to four NiMH batteries in series, which outputs 4.8V fully charged, which is around the same as the regulated voltage from the DC-DC converter, and therefore also suitable for the Raspberry Pi to use. The LTC4060 is an independent IC, which means it does not need an external microcontroller to function, it prevents over- and undervoltage. The schematic with which this IC is used can be seen below.
+
+![LTC4060 Schematic](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/raw/main/Wiki_Images/picture2.PNG)
 
 ![CoLAB V2 Power Board preview](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2_PCB_Schematic.png)
 
