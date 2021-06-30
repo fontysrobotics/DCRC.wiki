@@ -25,7 +25,7 @@ The CoLAB now has two different voltage sources available, to choose which will 
 All these previous IC's and their schematics have been combined into a single schematic that can be found below.
 ![CoLAB V2 Power Board preview](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2_PCB_Schematic.png)
 
-Since not all the IC were available for the simulation software used(MultiSim), the full PCB could not be simulated. 
+Since not all the IC were available for the simulation software used (MultiSim), the full PCB could not be simulated. 
 
 #New design
 
