@@ -22,7 +22,8 @@ The CoLAB now has two different voltage sources available, to choose which will 
 
 ![LTC4415 Schematic](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/raw/main/Wiki_Images/picture3.PNG)
 
-All these previous IC's and their schematics have been combined into a single schematic that can be found below.
+All these previous IC's and their schematics have been combined into a single schematic that can be found below. This schematic was converted into a PCB for use in the CoLAB
+
 ![CoLAB V2 Power Board preview](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2_PCB_Schematic.png)
 
 Since not all the IC were available for the simulation software used (MultiSim), the full PCB could not be simulated. 
