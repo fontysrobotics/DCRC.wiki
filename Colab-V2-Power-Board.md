@@ -27,7 +27,7 @@ All these previous IC's and their schematics have been combined into a single sc
 
 Since not all the IC were available for the simulation software used (MultiSim), the full PCB could not be simulated. 
 
-#New design
+# New design
 
 This PCB was a lot bigger than it needed to be and also not easy to work with, this since the copper is only on a single side of the board which means that some components need to be soldered in an unpleasant/unwanted way to make it work.
 
