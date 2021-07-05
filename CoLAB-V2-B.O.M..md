@@ -3,3 +3,6 @@ The CoLAB V2 needs a lot of different parts to function, not only the Raspberry 
 |Name| Value |
 |----|-------|
 |R1  | 4.42kΩ|
+|R1  | 4.42kΩ|
+|R1  | 4.42kΩ|
+|R1  | 4.42kΩ|
