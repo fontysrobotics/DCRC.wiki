@@ -1,1 +1,1 @@
-Details about the fire safety features will be explained here
+For the safety course of the minor the team decided to add safety features
