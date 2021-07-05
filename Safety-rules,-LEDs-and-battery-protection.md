@@ -39,9 +39,9 @@ These LEDs have all been attached to the robot and tested through the use of a s
 * The Connected LED is placed on GPIO 25 on the colab Pi.
 * The Error LED is placed on GPIO 15 on the colab Pi.
 * The Doing task LED is placed on GPIO 18 on the colab Pi.
-* The Closing LED in on object is placed on GPIO 23 on the colab Pi.
-* The Emergency protocol started LED is placed on GPIO 27 on the colab Pi.
-* The Battery low	LED is placed on the PCB inside Colab.
+* The Closing in on object (CIOO) LED in on object is placed on GPIO 23 on the colab Pi.
+* The Emergency protocol started (EPS) LED is placed on GPIO 27 on the colab Pi.
+* The Battery low LED is placed on the PCB inside Colab.
 * The Charging LED is placed on the PCB inside Colab.
 
 On, Connected and Error share a ground on pin 20. 
