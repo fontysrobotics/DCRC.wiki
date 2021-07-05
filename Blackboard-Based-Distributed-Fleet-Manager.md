@@ -1,6 +1,6 @@
 ## Setting up Ubuntu
 ### Laptop
-The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18.04. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
+The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18.04, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
 https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-Windows
 
@@ -66,11 +66,35 @@ The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed
 
 If after installing Xubuntu the GUI does not start properly you can try this:
 
-sudo apt install xserver-xorg-video-fbdev
+`sudo apt install xserver-xorg-video-fbdev`
 
-ctrl+alt+f2 (open a new terminal)
-startx
+`ctrl+alt+f2` (open a new terminal)
+
+`startx`
 
 add to /boot/firmware/syscfg.txt (or usercfg.txt):
 dtoverlay=vc4-fkms-v3d
 
+If you receive the following error while trying to build the bridge:
+
+````
+CMake Error at CMakeLists.txt:133 (find_package):
+By not providing "Findlaunch_testing_ament_cmake.cmake" in
+CMAKE_MODULE_PATH this project has asked CMake to find a package
+configuration file provided by "launch_testing_ament_cmake", but CMake did
+not find one.
+
+Could not find a package configuration file provided by
+"launch_testing_ament_cmake" with any of the following names:
+
+   launch_testing_ament_cmakeConfig.cmake
+   launch_testing_ament_cmake-config.cmake
+
+ Add the installation prefix of "launch_testing_ament_cmake" to
+ CMAKE_PREFIX_PATH or set "launch_testing_ament_cmake_DIR" to a directory
+ containing one of the above files.  If "launch_testing_ament_cmake"
+ provides a separate development package or SDK, be sure it has been
+ installed.
+````
+You can try this to fix it.
+`sudo apt install ros-dashing-launch*`
