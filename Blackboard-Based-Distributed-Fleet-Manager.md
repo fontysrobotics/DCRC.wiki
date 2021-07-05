@@ -1,8 +1,12 @@
 ## Setting up blackboard and ROS bridge
+In this part of the wiki it will be explained how to set up a laptop and a Raspberry Pi to use the blackboard and/or the ROS bridge. All the tutorials and software versions that were used are linked. Also the biggest problems and errors that were encountered are handled in the debugging and troubleshooting below.
+
 ### Laptop
-The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18.04, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
+The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04.5). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
 https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-Windows
+
+The ubuntu 18.04.5 image was downloaded from here: https://releases.ubuntu.com/18.04.5/
 
 These tutorials are for different Ubuntu versions, but if you download the right images for Ubuntu they also work for this project.
 
@@ -22,9 +26,11 @@ After building and sourcing the workspace, the blackboard can be launched using 
 Note: You may need to change the .launch file, this was edited for testing.
 
 ### Raspberry Pi
-For running ROS on the Raspberry Pi, Ubuntu server 18.04 was used with Xubuntu installed for developing.
+For running ROS on the Raspberry Pi, Ubuntu server 18.04.5 was used with Xubuntu installed for developing.
 This was done using this tutorial:
 https://maker.pro/raspberry-pi/projects/install-ubuntu-18044-lts-on-your-raspberry-pi-board
+
+With an ubuntu image downloaded from here, make sure to check the Raspberry Pi model: https://cdimage.ubuntu.com/releases/18.04.5/release/
 
 When using FontysWPA the cloud-init YAML file should look like this:
 
