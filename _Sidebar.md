@@ -26,7 +26,7 @@
 * [ROS Bridge]()
 * [Holonomic vehicle]()
 
-# Vehicle information
+# Vehicle Information
 * [Holonomic Vehicle](https://github.com/fontysrobotics/DCRC/wiki/Holonomic-Vehicle)
 * [MiR100](https://github.com/fontysrobotics/DCRC/wiki/MiR100)
 * [Omron LD](https://github.com/fontysrobotics/DCRC/wiki/Omron-LD)
