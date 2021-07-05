@@ -1,2 +1,2 @@
 
-![holonomic vehicle](https://github.com/fontysrobotics/DCRC/blob/Pictures/Hollonomic%20car.jpeg | width=100)
+![holonomic vehicle](https://github.com/fontysrobotics/DCRC/blob/Pictures/Hollonomic%20car.jpeg)
