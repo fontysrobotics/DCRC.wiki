@@ -14,3 +14,13 @@ The CoLAB V2 needs a lot of different parts to function, not only the Raspberry 
 |R10 | Resistor 124Ω|
 |R11 | Resistor 1kΩ|
 |R12 | Resistor 300Ω|
+|C1 | Capacitor 680μF|
+|C2 | Capacitor 220μF|
+|C3 | Capacitor 1.5nF|
+|C4 | Capacitor 10μF|
+|C5 | Capacitor 4.7μF|
+|L1 | Inductor 47μH|
+|D1 | Schottky Diode 1N5824|
+|D2 | LED|
+|D3 | LED|
+
