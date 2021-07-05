@@ -7,7 +7,7 @@ https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-
 To run the blackboard you'll need to have ROS 1 Melodic installed, this can be done using this tutorial: 
 http://wiki.ros.org/melodic/Installation/Ubuntu
 If you want to use the simulation environment with Gazebo you'll need the full installation. When installing it on a pi where you're not going to simulate the bare bones installation will be sufficient.
-The blackboard uses the following additional ROS packages:
+The blackboard uses the following additional ROS packages, which need to be installed (depends on the installation type):
 - urdf
 - amcl
 - xacro
