@@ -45,3 +45,5 @@ It turns out that the DC converter ordered by a prior group was not the 5V versi
 After this change was made to the schematic, a new PCB design was made to include these extra resistors. This new design has the same mounting holes as the previous version so the SolidWorks design of the CoLAB did not need any changes. A ground plane was added on both sides, the outputs for the fans were put together and the design looks cleaner/less chaotic.
 
 ![CoLAB V2.2 Power Board preview](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2.2_PCB.png) 
+
+This PCB is ready to be made and the Gerber files that most manufacturers need are in the [Physical_system/PCB folder](), ordering can be done via for example [JLCPCB](https://jlcpcb.com/), here it's cheap, fast and relatively good quality.
