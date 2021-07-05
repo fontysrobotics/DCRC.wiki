@@ -26,22 +26,22 @@ This was done using this tutorial:
 https://maker.pro/raspberry-pi/projects/install-ubuntu-18044-lts-on-your-raspberry-pi-board
 When using FontysWPA the cloud-init YAML file should look like this:
 
-network:
-    version: 2
-    ethernets:
-        eth0:
-            optional: true
-            dhcp4: true
-    wifis:
-        wlan0:
-            optional: true
-            access-points:
-                "FontysWPA":
-                    auth:
-                        key-management: eap
-                        identity: "your Fontys e-mail"
-                        password: "your Fontys password"
-            dhcp4: true
+> network:
+>     version: 2
+>     ethernets:
+>         eth0:
+>             optional: true
+>             dhcp4: true
+>     wifis:
+>         wlan0:
+>             optional: true
+>             access-points:
+>                 "FontysWPA":
+>                     auth:
+>                         key-management: eap
+>                         identity: "your Fontys e-mail"
+>                         password: "your Fontys password"
+>             dhcp4: true
 
 Sometimes the netplan commands did give some warnings/errors, but after rebooting there was most of the time a working internet connection.
 
