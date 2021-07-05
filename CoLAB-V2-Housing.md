@@ -10,6 +10,21 @@ To combat these problems, a new CoLAB housing was designed with these main point
 ![CoLAB V2 Housing](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2_Housing.JPG)
 
 Here the housing was shrunk down by a few centimetres, the PCB was also redesigned to also be a lot smaller, information about this can be found in [CoLABV V2 Power Board](https://github.com/fontysrobotics/DCRC/wiki/Colab-V2-Power-Board). The fans can still be placed in a configuration to only blow air inside of only blow air out, but one is meant to be sucking air in and the other to blow the hot air back out, this happens as far as possible away from each other to get as much cool and new air as possible. 
-The mounting holes were fully removed since they were not very useful at this moment in time, they can be added fairly easy in the same kind of configuration as in the previous design. The current group has taken the mounting holes of the Raspberry Pi and drilled them through the bottom to attach the CoLAB to the [Holonomic Vehicle](), this way the CoLAB was firmly on the vehicle and also easier to take apart after between tests.
+The mounting holes were fully removed since they were not very useful at this moment in time, they can be added fairly easy in the same kind of configuration as in the previous design. The current group has taken the mounting holes of the Raspberry Pi and drilled them through the bottom to attach the CoLAB to the [Holonomic Vehicle](https://github.com/fontysrobotics/DCRC/wiki/Holonomic-Vehicle), this way the CoLAB was firmly on the vehicle and also easier to take apart after between tests.
 
-# Detailed explaination
+# Detailed explanation
+
+A more detailed explanation will be given for the design of the parts of CoLAB V2, which consists of the parts that can be seen below in the exploded SolidWorks render.
+
+![CoLAB V2 Exploded View](https://github.com/fontysrobotics/DCRC/blob/Physical_System/Solidworks_Parts/Renders/render%20CoLAB%20exploded.JPG)
+
+## Top Plate
+The top plate of the CoLAB V2 was changed a few times before the team came to a final design. At first, the top plate was an actual plate with just "CoLAB 2.0" carved into the surface, but quickly the team also thought about the fact we need access to the GPIO pins of the Raspberry Pi for the motor drivers of the [Holonomic Vehicles](https://github.com/fontysrobotics/DCRC/wiki/Holonomic-Vehicle), which were added to comply with that requirement. Not only that but also a LED hole was made in the top plate, this LED is meant to signal to the user about certain states of the CoLAB, more about this is told in [Safety rules, LEDs and battery protection](https://github.com/fontysrobotics/DCRC/wiki/safety-rules,-LEDs-and-battery-protection).
+
+At some point further in the project, the conclusion was made that another Raspberry Pi was needed for the [Holonomic Vehicles](https://github.com/fontysrobotics/DCRC/wiki/Holonomic-Vehicle), which meant that another version of the top plate was designed to make place for this extra Raspberry Pi, it was placed to the side to not obstruct the other Pi's GPIO pins, the carved in text was also removed since it would be obstructed by the new Raspberry Pi anyway. The final version with all these additions can be seen in the render below.
+
+![CoLAB V2 topplate](https://github.com/fontysrobotics/DCRC/blob/Physical_System/Solidworks_Parts/Renders/render%20topplate.JPG)
+
+## PlaceHolder PCB
+The PCB was not fully complete before the end of the project, which meant that we used a placeholder design for the PCB to make sure everything fits as it should. This placeholder PCB was not loaded with details but rather boxes and cylinders around where the actual components would be, for most components even a little bigger than the original components to make sure everything fit even if small errors in placement occurs.
+
