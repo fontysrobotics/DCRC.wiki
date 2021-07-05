@@ -22,7 +22,7 @@ The blackboard uses the following additional ROS packages, which need to be inst
 Before building the workspace, you will need to change a few things in the environment.world file (in catkin_ws/src/simulation/simenv/worlds)
 In line 63 and 76 you need to change the path to your own path to the files mentioned there. This is only needed when you are launching the simulation environment.
 
-After building and sourcing the workspace, the blackboard can be launched using 'roslaunch bbinstance blackboard.launch'.
+After building and sourcing the workspace, the blackboard can be launched using `roslaunch bbinstance blackboard.launch`.
 Note: You may need to change the .launch file, this was edited for testing.
 
 ### Raspberry Pi
