@@ -15,12 +15,16 @@ The following parts need to be ordered or picked out of stock:
 - (2x) Ultra wideband tag
 - (1x) Dupont 20x2 jumper connector
 - (2x) Dupont 6x1 jumper connector
+- (2x) USB to USB-C
+- (2x) USB to Micro-USB
 - Cables
-*The rest of the parts are part of  the CoLAB and can be found at:https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-Housing
+*The rest of the parts are part of  the CoLAB and can be found at: https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-Housing
 
 For the electric connections the following schematic is made:
 https://github.com/fontysrobotics/DCRC/tree/Physical_System/Electric_schematics
 ![electric schematic holonomic vehicle](https://github.com/fontysrobotics/DCRC/blob/Pictures/Hollonomic%20electric%20setup.jpg)
+The Tags are powered by USB coming from the CoLAB, the USB to Micro-USB cables. 
+The PI and CoLAB Will be powered by the buck converters, the USB to USB-C cables.
 
 
 
