@@ -47,8 +47,8 @@ The values shown below are for _**1**_ CoLAB V2.
 |4x AAA NiMH battery holder| 1| Backup battery|
 |Rocker Switch| 1| Power switch|
 |M12 cable gland| 1| Getting cables in CoLAB|
-|7mm LED housing| 7| protect LEDs|
-|M3 nut| 16| fastener|
+|7mm LED housing| 7| Fasten LEDs|
+|M3 nut| 16| Fastener|
 |M3x15 screw| 7|Fans|
 |M3x5 screw| 7|PCB/topplate|
 |M3x5 countersunk screw| 2|Battery holder|
