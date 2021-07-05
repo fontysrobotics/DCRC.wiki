@@ -45,5 +45,5 @@ Even more thought has gone into the placement of the fans together with the desi
 
 ## Miscellaneous
 There are some smaller parts on the CoLAB V2 that have a reason for being at certain points in the design but are not enough to have their own chapters, such as the power switch, the cable gland and the battery holder. The power switch and the cable gland have been strategically placed around the PCB, because the power input will come through the cable gland, into the power switch and then straight to the PCB where it will be converted into 5V for the Raspberry Pi and to charge the batteries, this way there is only a small length of cables needed which makes the CoLAB V2 more user friendly. 
-The battery holder is placed with a bit of clearance from the top plate so cables can go underneath it and get interference 
+The battery holder is placed with a bit of clearance from the top plate so cables can go in between it and not interfere with anything else going on with the Raspberry Pi and the PCB. Not only that but the orientation of the Battery is placed such that the cables are closest to the PCB while the PCB could still be placed right against it to reduce the needed space.
 
