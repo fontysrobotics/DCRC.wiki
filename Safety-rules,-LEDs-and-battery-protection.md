@@ -10,4 +10,4 @@ To see what the robot is doing LEDs are one of the best ways.
 
 # Battery safety
 
-To prevent blowing up the robot by simply connecting it a bettery safety design has been made.
+To prevent blowing up the robot by simply connecting it a battery safety design has been made.
