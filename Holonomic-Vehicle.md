@@ -17,7 +17,9 @@ The following parts need to be ordered or picked out of stock:
 - (2x) Dupont 6x1 jumper connector
 - (2x) USB to USB-C
 - (2x) USB to Micro-USB
+- (1x) Lidar with USB cable(Optional)
 - Cables
+
 *The rest of the parts are part of  the CoLAB and can be found at: https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-Housing
 
 For the electric connections the following schematic is made:
