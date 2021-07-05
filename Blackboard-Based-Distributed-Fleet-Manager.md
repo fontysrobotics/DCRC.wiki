@@ -4,6 +4,8 @@ The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
 https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-Windows
 
+These tutorials are for different Ubuntu versions, but if you download the right images for Ubuntu they also work for this project.
+
 To run the blackboard you'll need to have ROS 1 Melodic installed, this can be done using this tutorial: 
 http://wiki.ros.org/melodic/Installation/Ubuntu
 If you want to use the simulation environment with Gazebo you'll need the full installation. When installing it on a pi where you're not going to simulate the bare bones installation will be sufficient.
