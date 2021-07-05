@@ -8,6 +8,7 @@
 # Safety
 * [Fire Safety](https://github.com/fontysrobotics/DCRC/wiki/Fire-Safety)
 * [Obstacle Avoidance](https://github.com/fontysrobotics/DCRC/wiki/Obstacle-Avoidance)
+* [Safety LED's and battery protection](https://github.com/fontysrobotics/DCRC/wiki/safety-rules,-LEDs-and-battery-protection)
 
 # CoLAB V2 Information
 * [CoLAB V2 Housing](https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-Housing)
