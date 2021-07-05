@@ -34,22 +34,22 @@ These values all correspond to the schematic below.
 
 The values shown below are for _**1**_ CoLAB V2.
 
-|Name| Amount|
-|----|-------|
-|30x30X10 Fan| 2|  test
-|Red LED| 2|
-|Green LED| 1|
-|Blue LED| 1|
-|Yellow LED| 3|
-|RGB LED| 1|
-|Raspberry Pi 4B| 1|
-|CoLAB V2 PCB| 1|
-|4x AAA NiMH battery holder| 1|
-|Rocker Switch| 1|
-|M12 cable gland| 1|
-|7mm LED housing| 7|
-|M3 nut| 16|
-|M3x15 screw| 7|
-|M3x5 screw| 7|
-|M3x5 countersunk screw| 2|
-|M2.5x5 screw| 4|
+|Name| Amount| Use |
+|----|-------|-----|
+|30x30X10 Fan| 2|  Cooling|
+|Red LED| 2| Error/Emergency|
+|Green LED| 1| On|
+|Blue LED| 1| Connected|
+|Yellow LED| 3| Battery Low/Charging/Doing Task|
+|RGB LED| 1| Object closing in|
+|Raspberry Pi 4B| 1| Control system|
+|CoLAB V2 PCB| 1| Suppling power|
+|4x AAA NiMH battery holder| 1| Backup battery|
+|Rocker Switch| 1| Power switch|
+|M12 cable gland| 1| Getting cables in CoLAB|
+|7mm LED housing| 7| protect LEDs|
+|M3 nut| 16| fastener|
+|M3x15 screw| 7|fastener|
+|M3x5 screw| 7|fastener|
+|M3x5 countersunk screw| 2|fastener|
+|M2.5x5 screw| 4|fastener|
