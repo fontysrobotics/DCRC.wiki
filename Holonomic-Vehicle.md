@@ -19,6 +19,7 @@ The following parts need to be ordered or picked out of stock:
 *The rest of the parts are part of  the CoLAB and can be found at:https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-Housing
 
 For the electric connections the following schematic is made:
+https://github.com/fontysrobotics/DCRC/tree/Physical_System/Electric_schematics
 ![electric schematic holonomic vehicle](https://github.com/fontysrobotics/DCRC/blob/Pictures/Hollonomic%20electric%20setup.jpg)
 
 
