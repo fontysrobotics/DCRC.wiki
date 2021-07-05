@@ -111,6 +111,5 @@ Could not find a package configuration file provided by
  provides a separate development package or SDK, be sure it has been
  installed.
 ````
-You can try this to fix it.
-`sudo apt install ros-dashing-launch*`
+You can try this to fix it: `sudo apt install ros-dashing-launch*`
 
