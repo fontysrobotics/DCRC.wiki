@@ -4,7 +4,9 @@ Right now the focus will be on the code to get the position of the tags, in [How
 
 # Setup of the code
 To use the UWB tags a few lines of code will be needed to get the communication started, this code uses the "Serial" library in python to get the communication with the tags.
+
 This piece of the code consists of setting up the communication speed, bytesize and some other communication rules. The code that should run once for every tag as a setup is seen below. **The Serial ID for the tag will be unique for every tag and the code will not run if that specific tag is not connected**.
+
 To get the Serial ID on the Raspberry Pi, go to the "/dev/serial/by-id" folder, in there a file will appear for every tag connected, to check which tag has which ID, just disconnect one and the file with its ID will disappear and leave you with only the one still connected, after that you can connect the other tag again and check that tag's ID.
 
 ```
@@ -39,7 +41,11 @@ data= str(SerialComm .readline())
 ```
 
 Now, "data" will contain a string with the position of the tag, the only problem left; it's a string and not the separated X, Y and Z values we want. To resolve this problem, the following piece of code can be used.
-This piece of code will split the string into multiple values and store that in a list with the same name. The place where the string is split into multiple values is at the spaces, the original message will look something like "x:2.0 y:3.0 z:1.0 qf:0.0\\r\\n", after this string is split at its spaces a list like this will come out: data["","x:2.0","y:3.0","z:1.0","qf:0.0\\r\\n"]. But to use these values we only want the actual values and not the "x:" and such in front, to solve this we take those letters and replace them with nothing, and convert the leftover values to floats. This makes the list look something like: data["",2.0,3.0,2.0,"0.0\\r\\n"], This already looks a lot more like a useable list. The last thing that should be done is to remove the first empty string and the letters at the last string, this results in the list looking like: data[2.0,3.0,1.0,0.0].
+
+This piece of code will split the string into multiple values and store that in a list with the same name. The place where the string is split into multiple values is at the spaces, the original message will look something like "x:2.0 y:3.0 z:1.0 qf:0.0\\r\\n", after this string is split at its spaces a list like this will come out: data["","x:2.0","y:3.0","z:1.0","qf:0.0\\r\\n"]. 
+
+But to use these values we only want the actual values and not the "x:" and such in front, to solve this we take those letters and replace them with nothing, and convert the leftover values to floats. This makes the list look something like: data["",2.0,3.0,2.0,"0.0\\r\\n"], This already looks a lot more like a useable list. The last thing that should be done is to remove the first empty string and the letters at the last string, this results in the list looking like: data[2.0,3.0,1.0,0.0].
+
 This data can then be used by other functions to make calculations or visualize where the tag is located.
 
 ```
