@@ -12,8 +12,8 @@
 * Do not throw batteries in fire.
 
 ## 1.2 Safety protocols
-Joost and Hessel made a fire emergency safety program. In case of this program being engaged a robot will have two kinds of behavior. If the robots detects fire it will stand still immediately. If the robot gets a fire notice through the system it will move to the nearest wall to stay out of the way.
-In all cases personal safety is first. If possible extinguish the fire and call 112. Ask for the fire department and provide your location. 
+In case the fire safety program is engaged a robot will have two kinds of behavior. If the robots detects fire it will stand still immediately. If the robot gets a fire notice through the system it will move to the nearest wall to stay out of the way.
+In all cases personal safety goes first. If possible extinguish the fire and call 112. Ask for the fire department and provide your location. 
 
 For more details about the fire emergency program read the fire emergency report.
 
