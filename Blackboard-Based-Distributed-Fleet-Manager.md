@@ -2,7 +2,7 @@
 In this part of the wiki it will be explained how to set up a laptop and a Raspberry Pi to use the blackboard and/or the ROS bridge. All the tutorials and software versions that were used are linked. Also, the biggest problems and errors that were encountered are handled in the debugging and troubleshooting below.
 
 ### Laptop
-The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04.5). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
+The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop, it needs to run Ubuntu Bionic Beaver (18.04.5). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
 https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-Windows
 
@@ -22,11 +22,11 @@ The blackboard uses the following additional ROS packages, which need to be inst
 Before building the workspace, you will need to change a few things in the environment.world file (in catkin_ws/src/simulation/simenv/worlds)
 In line 63 and 76 you need to change the path to your own path to the files mentioned there. This is only needed when you are launching the simulation environment.
 
-After building and sourcing the workspace, the blackboard can be launched using `roslaunch bbinstance blackboard.launch`.
+After building and sourcing the workspace, the blackboard can be launched using `roslaunch bbinstance blackboard.launch`. The simulation environment can be launched with `roslaunch simenv simenv.launch`.
 Note: You may need to change the .launch file, this was edited for testing.
 
 ### Raspberry Pi
-For running ROS on the Raspberry Pi, Ubuntu server 18.04.5 was used with Xubuntu installed for developing. While developing it is easier to have a GUI like Xubuntu, after developing when the Raspberry Pi's are fully implemented in the robot a GUI would not be necessary anymore and Ubuntu server alone would be better.
+For running ROS on the Raspberry Pi, Ubuntu server 18.04.5 was used with Xubuntu installed for developing. While developing it is easier to have a GUI like Xubuntu, after developing when the Raspberry Pi's are fully implemented in the robot, a GUI would not be necessary anymore and Ubuntu server alone would be better because it uses less recources.
 Ubuntu server with Xubuntu was installed using this tutorial:
 https://maker.pro/raspberry-pi/projects/install-ubuntu-18044-lts-on-your-raspberry-pi-board
 
@@ -52,8 +52,8 @@ network:
                         password: "your Fontys password"
             dhcp4: true
 ````
-
-Sometimes the netplan commands did give some warnings/errors, but after rebooting there was, most of the time, a working internet connection.
+The FontysWPA actually uses the peap key-management with the MSCHAPV2 authentication protocol, but the configuration above works and adding the other key-management and authentication protocol break it.
+Sometimes the netplan commands did give some warnings/errors, but after rebooting there always was a working internet connection.
 
 ROS Melodic can be installed with the same tutorial mentioned above, on the Raspberry Pi I would recommend the bare bones installation.
 
@@ -61,10 +61,10 @@ ROS Melodic can be installed with the same tutorial mentioned above, on the Rasp
 To have communication between ROS 1 (Blackboard) and ROS 2 (CoLAB) the ROS bridge from this github repository was used:
 https://github.com/ros2/ros1_bridge
 
+While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b ros_distro https://github.com/ros2/ros1_bridge.git` otherwise the bridge will not build.
+
 For setting up the bridge this tutorial might come in handy:
 https://github.com/lFatality/ros2_bridge_custom_interfaces
-
-While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b dashing https://github.com/ros2/ros1_bridge.git` otherwise the bridge will not build.
 
 You could swap the ros1ws and ros2ws with the blackboard workspace and the CoLAB workspace, make sure to edit the source files accordingly.
 The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard. ROS 2 Dashing was installed using this tutorial: https://docs.ros.org/en/dashing/Installation/Ubuntu-Install-Debians.html
@@ -77,7 +77,7 @@ A part of the result of this project is that the bridge worked with ROS 1 and RO
 
 The communication from the laptop to the CoLAB Pi worked great from the start, communication the other way around did not work that great. This was fixed using the Paramiko library for Python with which an ssh connection is established between the laptop and the CoLAB Pi.
 The communication between the CoLAB Pi and the RobotPi also did not work but this part could not be fixed in the time for the project.
-The idea was to have the ROS1 bridge running on the RobotPi, which would receive ROS 1 topics and bridge them to ROS 2 so the RobotPackage software could use those topics. The bridge never got to receive those topics so could not bridge them. The problem probably lies in the network configuration with the ROS Master (which is the laptop), but unfortunately there was not enough time to look further into this. 
+The idea was to have the ROS 1 bridge running on the RobotPi, which would receive ROS 1 topics and bridge them to ROS 2 so the RobotPackage software could use those topics. The bridge never got to receive those topics so could not bridge them. The problem probably lies in the network configuration with the ROS Master (which is the laptop), but unfortunately there was not enough time to look further into this. 
 
 ### Debugging and troubleshooting
 
