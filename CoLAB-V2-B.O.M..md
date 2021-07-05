@@ -26,3 +26,5 @@ The CoLAB V2 needs a lot of different parts to function, not only the Raspberry 
 |D2 | LED|
 |D3 | LED|
 
+These values all correspond to the schematic below.
+![CoLAB V2.2 PCB schematic](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2.2_PCB_Schematic.png)
