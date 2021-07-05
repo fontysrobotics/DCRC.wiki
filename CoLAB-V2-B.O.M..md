@@ -49,7 +49,7 @@ The values shown below are for _**1**_ CoLAB V2.
 |M12 cable gland| 1| Getting cables in CoLAB|
 |7mm LED housing| 7| protect LEDs|
 |M3 nut| 16| fastener|
-|M3x15 screw| 7|fastener|
-|M3x5 screw| 7|fastener|
-|M3x5 countersunk screw| 2|fastener|
-|M2.5x5 screw| 4|fastener|
+|M3x15 screw| 7|Fans|
+|M3x5 screw| 7|PCB/topplate|
+|M3x5 countersunk screw| 2|Battery holder|
+|M2.5x5 screw| 4|Raspberry Pi|
