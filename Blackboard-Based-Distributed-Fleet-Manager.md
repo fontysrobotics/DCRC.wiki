@@ -56,10 +56,12 @@ https://github.com/ros2/ros1_bridge
 For setting up the bridge this tutorial might come in handy:
 https://github.com/lFatality/ros2_bridge_custom_interfaces
 
+While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b dashing https://github.com/lFatality/ros2_bridge_custom_interfaces.git` otherwise the bridge will not build.
+
 You could swap the ros1ws and ros2ws with the blackboard workspace and the CoLAB workspace, make sure to edit the source files accordingly.
 The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard.
 
-The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages 
+The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages a custom ROS 2 package was created with the TaskMsg message. The bridge requires some mapping rules to know how the message should be bridged. Additional custom messages can be added the same way as the TaskMsg.
 
 
 ### Debugging and troubleshooting
@@ -74,6 +76,10 @@ If after installing Xubuntu the GUI does not start properly you can try this:
 
 add to /boot/firmware/syscfg.txt (or usercfg.txt):
 dtoverlay=vc4-fkms-v3d
+
+
+***
+
 
 If you receive the following error while trying to build the bridge:
 
@@ -98,3 +104,4 @@ Could not find a package configuration file provided by
 ````
 You can try this to fix it.
 `sudo apt install ros-dashing-launch*`
+
