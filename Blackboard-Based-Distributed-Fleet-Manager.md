@@ -45,7 +45,7 @@ network:
             dhcp4: true
 ````
 
-Sometimes the netplan commands did give some warnings/errors, but after rebooting there was most of the time a working internet connection.
+Sometimes the netplan commands did give some warnings/errors, but after rebooting there was, most of the time, a working internet connection.
 
 ROS Melodic can be installed with the same tutorial mentioned above, on the Raspberry Pi I would recommend the bare bones installation.
 
