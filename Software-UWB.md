@@ -28,6 +28,7 @@ time.sleep(0.5)
 SerialComm .open()
 ```
 
+# Data reading
 Now you are ready to get the position from the tags that are hooked up to the Raspberry Pi.
 To do this, this piece of code should be used. It writes some data on the Serial line and after that reads that data and convert it to a string which will be used later to get the X, Y and Z positions of the tag
 
