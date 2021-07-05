@@ -1,13 +1,15 @@
 # 1. Safety rules and protocols
+This chapter describes some safety rules which should be follow when using the CoLAB and the robot it is attached to. The second part contains a short action list about what to do in case of a fire.
+
 ## 1.1 Safety rules
-* The robot and colab are only meant for inside use.
+* The robot and CoLAB are only meant for inside use.
 * Do not spray the robot with or submerge the robot in water or other fluids.
-* In case of smoke from the robot or colab, if safely possible turn off the robot and remove the power source.
-* In case of fire on the robot or colab, extinguish using a powder extinguisher.
-* Do not utilize the robot and colab when it or parts of it are damaged.
+* In case of smoke from the robot or CoLAB, if safely possible turn off the robot and remove the power source.
+* In case of fire on the robot or CoLAB, extinguish using a powder extinguisher.
+* Do not utilize the robot and CoLAB when it or parts of it are damaged.
 * Do not utilize the robot near open containers of water or other fluids.
 * When lifting the robot, do so from the side of the mounting plate without the on/off switch. 
-* Do not lift the robot by the colab or the front and back mounting structures.
+* Do not lift the robot by the CoLAB or the front and back mounting structures.
 * Hand in broken batteries with chemical waste.
 * Do not throw batteries in fire.
 
@@ -19,6 +21,8 @@ For more details about the fire emergency program read the fire emergency report
 
 
 # 2. Indication LEDs
+This chapter will explain what each of the LEDs on the CoLAB does and how they are connected.
+
 ## 2.1 List of LEDs and their functions
 
 When working with a robot it is always good to know what is happening inside the robot. To make it possible for the user to see which functions are active and which commands are executed. Therefore several LED’s have been installed in the robot.
@@ -51,6 +55,8 @@ Doing task, Closing in on object and Emergency protocol started share a ground o
 
 
 # 3. Battery safety
+This chapter contains information about the battery undercharge protection, the raspberry pi over voltage protection and the proces of designing this circuit. 
+
 ## 3.1 Design
 The top part of the circuit depicted to the left is the battery undercharge protection. This part of the circuit makes use of an 1N4738A Zener diode and R1 a 1kΩ resistor in series connected to the base pin of a NPN TIP120 transistor. This circuit only allows enough voltage to flow to the robot for the raspberry pi to power on when the charge of the battery is above 12V. This limit is chosen because 12V is the lowest output voltage acceptable to use from the battery. Lower than this voltage may damage the battery. This part of the circuit is tested and works.
 
