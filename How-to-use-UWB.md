@@ -1,4 +1,4 @@
-Dit schrijft joost morgen
+Dit schrijft _**Joost**_ morgen
 
 # Setting up new tags and anchors
 
