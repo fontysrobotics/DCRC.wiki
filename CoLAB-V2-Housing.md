@@ -29,3 +29,21 @@ At some point further in the project, the conclusion was made that another Raspb
 ## PlaceHolder PCB
 The PCB was not fully complete before the end of the project, which meant that we used a placeholder design for the PCB to make sure everything fits as it should. This placeholder PCB was not loaded with details but rather boxes and cylinders around where the actual components would be, for most components even a little bigger than the original components to make sure everything fit even if small errors in placement occurs.
 
+## Raspberry Pi
+The Raspberry Pi in the CoLAB is the brain of the operations, everything goes into or comes out of it. This also resulted in the Raspberry Pi being the literal centre of the CoLAB V2, so everything can easily be connected to it without using a lot of cables because those only make everything more confusing than it has to be.
+
+## Fans
+The fans are strategically placed to suck the air in at the one corner like seen in the render below.
+
+![CoLAB V2 render front](https://github.com/fontysrobotics/DCRC/blob/Physical_System/Solidworks_Parts/Renders/render%20colab%20front.JPG)
+
+And after that blow the air out on the opposite corner of the CoLAB like can be seen in the next render below.
+
+![CoLAB V2 render back](https://github.com/fontysrobotics/DCRC/blob/Physical_System/Solidworks_Parts/Renders/render%20colab%20back.JPG)
+
+Even more thought has gone into the placement of the fans together with the design for the CoLAB V2, the component that will probably be producing the most heat on the [PCB](https://github.com/fontysrobotics/DCRC/wiki/Colab-V2-Power-Board) has been moved as far away from the most heat-producing part of the Raspberry Pi, this way the air is not getting very hot in a single area, but only somewhat hot in multiple areas which improve the cooling efficiency. 
+
+## Miscellaneous
+There are some smaller parts on the CoLAB V2 that have a reason for being at certain points in the design but are not enough to have their own chapters, such as the power switch, the cable gland and the battery holder. The power switch and the cable gland have been strategically placed around the PCB, because the power input will come through the cable gland, into the power switch and then straight to the PCB where it will be converted into 5V for the Raspberry Pi and to charge the batteries, this way there is only a small length of cables needed which makes the CoLAB V2 more user friendly. 
+The battery holder is placed with a bit of clearance from the top plate so cables can go underneath it and get interference 
+
