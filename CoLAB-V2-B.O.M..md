@@ -27,4 +27,29 @@ The CoLAB V2 needs a lot of different parts to function, not only the Raspberry 
 |D3 | LED|
 
 These values all correspond to the schematic below.
+
 ![CoLAB V2.2 PCB schematic](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2.2_PCB_Schematic.png)
+
+# CoLAB V2 housing
+
+The values shown below are for _**1**_ CoLAB V2.
+
+|Name| Amount|
+|----|-------|
+|30x30X10 Fan| 2|
+|Red LED| Amount|
+|Green LED| Amount|
+|Blue LED| Amount|
+|Yellow LED| Amount|
+|RGB LED| Amount|
+|Raspberry Pi 4B| 1|
+|CoLAB V2 PCB| 1|
+|4x AAA NiMH battery holder| 1|
+|Rocker Switch| 1|
+|M12 cable gland| 1|
+|7mm LED housing| 7|
+|M3 nut| 16|
+|M3x15 screw| 7|
+|M3x5 screw| 7|
+|M3x5 countersunk screw| 2|
+|M2.5x5 screw| 4|
