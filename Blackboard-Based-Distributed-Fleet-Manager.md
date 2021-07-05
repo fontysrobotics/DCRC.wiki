@@ -12,7 +12,7 @@ These tutorials are for different Ubuntu versions, but if you download the right
 
 To run the blackboard you'll need to have ROS 1 Melodic installed, this can be done using this tutorial: 
 http://wiki.ros.org/melodic/Installation/Ubuntu
-If you want to use the simulation environment with Gazebo you'll need the full installation. When installing it on a pi where you're not going to simulate the bare bones installation will be sufficient.
+If you want to use the simulation environment with Gazebo you'll need the full installation. When installing it on a pi on which you're not going to simulate, the bare bones installation will be sufficient.
 The blackboard uses the following additional ROS packages, which need to be installed (depends on the installation type):
 - urdf
 - amcl
@@ -67,7 +67,7 @@ https://github.com/lFatality/ros2_bridge_custom_interfaces
 While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b dashing https://github.com/ros2/ros1_bridge.git` otherwise the bridge will not build.
 
 You could swap the ros1ws and ros2ws with the blackboard workspace and the CoLAB workspace, make sure to edit the source files accordingly.
-The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard.
+The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard. ROS 2 Dashing was installed using this tutorial: https://docs.ros.org/en/dashing/Installation/Ubuntu-Install-Debians.html
 
 The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages a custom ROS 2 package was created with the TaskMsg message. The bridge requires some mapping rules to know how the message should be bridged. Additional custom messages can be added the same way as the TaskMsg and is also explained in the ROS 1 bridge tutorial mentioned above.
 
