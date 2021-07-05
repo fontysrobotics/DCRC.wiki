@@ -11,3 +11,5 @@ To combat these problems, a new CoLAB housing was designed with these main point
 
 Here the housing was shrunk down by a few centimetres, the PCB was also redesigned to also be a lot smaller, information about this can be found in [CoLABV V2 Power Board](https://github.com/fontysrobotics/DCRC/wiki/Colab-V2-Power-Board). The fans can still be placed in a configuration to only blow air inside of only blow air out, but one is meant to be sucking air in and the other to blow the hot air back out, this happens as far as possible away from each other to get as much cool and new air as possible. 
 The mounting holes were fully removed since they were not very useful at this moment in time, they can be added fairly easy in the same kind of configuration as in the previous design. The current group has taken the mounting holes of the Raspberry Pi and drilled them through the bottom to attach the CoLAB to the [Holonomic Vehicle](), this way the CoLAB was firmly on the vehicle and also easier to take apart after between tests.
+
+# Detailed explaination
