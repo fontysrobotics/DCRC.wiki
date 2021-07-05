@@ -59,7 +59,7 @@ https://github.com/lFatality/ros2_bridge_custom_interfaces
 You could swap the ros1ws and ros2ws with the blackboard workspace and the CoLAB workspace, make sure to edit the source files accordingly.
 The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard.
 
-The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages
+The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages 
 
 
 ### Debugging and troubleshooting
