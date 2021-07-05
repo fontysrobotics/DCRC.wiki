@@ -26,8 +26,8 @@ After building and sourcing the workspace, the blackboard can be launched using 
 Note: You may need to change the .launch file, this was edited for testing.
 
 ### Raspberry Pi
-For running ROS on the Raspberry Pi, Ubuntu server 18.04.5 was used with Xubuntu installed for developing.
-This was done using this tutorial:
+For running ROS on the Raspberry Pi, Ubuntu server 18.04.5 was used with Xubuntu installed for developing. While developing it is easier to have a GUI like Xubuntu, after developing when the Raspberry Pi's are fully implemented in the robot a GUI would not be necessary anymore and Ubuntu server alone would be better.
+Ubuntu server with Xubuntu was installed using this tutorial:
 https://maker.pro/raspberry-pi/projects/install-ubuntu-18044-lts-on-your-raspberry-pi-board
 
 With an ubuntu image downloaded from here, make sure to check the Raspberry Pi model: https://cdimage.ubuntu.com/releases/18.04.5/release/
@@ -75,7 +75,7 @@ A part of the result of this project is that the bridge worked with ROS 1 and RO
 
 > Laptop (blackboard instance) <==> CoLAB Raspberry Pi (Robotinstance) <==> RobotPi (ROS 2 RobotPackage)
 
-The communication from the laptop to the CoLAB Pi worked great from the start, communication the other way around did not work. This was fixed using the Paramiko library for Python with which an ssh connection is established between the laptop and the CoLAB Pi.
+The communication from the laptop to the CoLAB Pi worked great from the start, communication the other way around did not work that great. This was fixed using the Paramiko library for Python with which an ssh connection is established between the laptop and the CoLAB Pi.
 The communication between the CoLAB Pi and the RobotPi also did not work but this part could not be fixed in the time for the project.
 The idea was to have the ROS1 bridge running on the RobotPi, which would receive ROS 1 topics and bridge them to ROS 2 so the RobotPackage software could use those topics. The bridge never got to receive those topics so could not bridge them. The problem probably lies in the network configuration with the ROS Master (which is the laptop), but unfortunately there was not enough time to look further into this. 
 
