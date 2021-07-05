@@ -39,14 +39,14 @@ These LED’s are:
 These LEDs have all been attached to the robot and tested through the use of a simple program (appendix 1). All LEDs are functional and are ready for use. However an example of the LED system fully working cannot be provided due to the fact that a central part of the software for the robot could not be completed in time. Because of this the robot cannot function properly as of now.
 
 ## 2.2 LED installation positions
-* The On LED is placed on the 3.3V output on pin position 1 on the colab Pi.
-* The Connected LED is placed on GPIO 25 on the colab Pi.
-* The Error LED is placed on GPIO 15 on the colab Pi.
-* The Doing task LED is placed on GPIO 18 on the colab Pi.
-* The Closing in on object (CIOO) LED in on object is placed on GPIO 23 on the colab Pi.
-* The Emergency protocol started (EPS) LED is placed on GPIO 27 on the colab Pi.
-* The Battery low LED is placed on the PCB inside Colab.
-* The Charging LED is placed on the PCB inside Colab.
+* The On LED is placed on the 3.3V output on pin position 1 on the CoLAB Pi.
+* The Connected LED is placed on GPIO 25 on the CoLAB Pi.
+* The Error LED is placed on GPIO 15 on the CoLAB Pi.
+* The Doing task LED is placed on GPIO 18 on the CoLAB Pi.
+* The Closing in on object (CIOO) LED in on object is placed on GPIO 23 on the CoLAB Pi.
+* The Emergency protocol started (EPS) LED is placed on GPIO 27 on the CoLAB Pi.
+* The Battery low LED is placed on the PCB inside CoLAB.
+* The Charging LED is placed on the PCB inside CoLAB.
 
 On, Connected and Error share a ground on pin 20. 
 Doing task, Closing in on object and Emergency protocol started share a ground on pin 14.
@@ -82,16 +82,17 @@ The first set of test went as follows:
 -	With R1 = 4.7 kΩ the lowest required voltage from the source is Umin = 13.70 V. This is too high. Choosing a lower value resistor to let a higher voltage through.
 -	With R1 = 1.0 kΩ the lowest required voltage from the source is Umin = 13.50 V. This is too high. Choosing a lower value resistor to let a higher voltage through.
 -	With R1 = 330 Ω the lowest required voltage from the source is Umin = 13.50 V. This is the same as the previous test, apparently the difference in resistor value is too small to make a difference.
+
 To get the minimum required voltage lower the Zener diode needs to have a lower Zener voltage so the circuit will let more voltage trough. Seeing as the combination of a 10V Zener diode and a resistor of 1.0 kΩ resulted in a Umin of 13.50 V, it can be assumed that to get to a Umin of 12V the circuit need to require 1.5 V less. This can be achieved by choosing a Zener diode with a Zener Voltage of 8.5V, the closest two Zener diode types have a Zener voltage of 9.1 V and a 8.2 V.
 
 To find out witch of the two is better a quick test of both with a 10 kΩ and a 1.0 kΩ resistor:
 With the 9.1 V Zener diode:
-R = 10 kΩ  Umin = 13.60 V
-R = 1.0 kΩ  Umin = 12.50 V
+* R = 10 kΩ then Umin = 13.60 V
+* R = 1.0 kΩ then Umin = 12.50 V
 
 With the 8.2 V Zener diode:
-R = 10 kΩ  Umin = 12.90 V
-R = 1.0 kΩ  Umin = 12.00 V
+* R = 10 kΩ then Umin = 12.90 V
+* R = 1.0 kΩ then Umin = 12.00 V
 
 The 8.2 V Zener diode combined with the 1.0 kΩ resistor nicely results in a minimum require voltage of 12.00 V from the battery. This will protect the battery from being used to start the robot when it contains less than 12 V. but will it protect the battery from continuous use when the robot is already on, a quick test shows the answer is no. When the source voltage is lowered while the raspberry pi is still on it turns off at 11.20 V due to not getting enough charge. This is not good for the battery and the raspberry pi.
 
