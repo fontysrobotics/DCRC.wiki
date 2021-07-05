@@ -36,12 +36,12 @@ The values shown below are for _**1**_ CoLAB V2.
 
 |Name| Amount|
 |----|-------|
-|30x30X10 Fan| 2|
-|Red LED| Amount|
-|Green LED| Amount|
-|Blue LED| Amount|
-|Yellow LED| Amount|
-|RGB LED| Amount|
+|30x30X10 Fan| 2|  test
+|Red LED| 2|
+|Green LED| 1|
+|Blue LED| 1|
+|Yellow LED| 3|
+|RGB LED| 1|
 |Raspberry Pi 4B| 1|
 |CoLAB V2 PCB| 1|
 |4x AAA NiMH battery holder| 1|
