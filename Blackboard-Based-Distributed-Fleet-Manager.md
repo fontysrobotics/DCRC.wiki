@@ -1,4 +1,4 @@
-## Setting up Ubuntu
+## Setting up blackboard and ROS bridge
 ### Laptop
 The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18.04, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop the laptop needs to run Ubuntu Bionic Beaver (18.04). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
