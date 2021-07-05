@@ -16,7 +16,7 @@
 * [CoLAB V2 B.O.M.](https://github.com/fontysrobotics/DCRC/wiki/CoLAB-V2-B.O.M.)
 
 # Ultra Wide Band
-* [How to use UWB]()
+* [How to use UWB](https://github.com/fontysrobotics/DCRC/wiki/How-to-use-UWB)
 * [Software]()
 * [Accuracy testing](https://github.com/fontysrobotics/DCRC/wiki/Accuracy-testing)
 
