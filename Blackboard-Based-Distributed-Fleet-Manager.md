@@ -56,13 +56,18 @@ https://github.com/ros2/ros1_bridge
 For setting up the bridge this tutorial might come in handy:
 https://github.com/lFatality/ros2_bridge_custom_interfaces
 
-While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b dashing https://github.com/lFatality/ros2_bridge_custom_interfaces.git` otherwise the bridge will not build.
+While cloning from github make sure you're on the right branch for your ROS distro, so to clone use: `git clone -b dashing https://github.com/ros2/ros1_bridge.git` otherwise the bridge will not build.
 
 You could swap the ros1ws and ros2ws with the blackboard workspace and the CoLAB workspace, make sure to edit the source files accordingly.
 The bridge needs ROS 1 and ROS 2 installed, for the blackboard Melodic is needed so Ubuntu 18.04 is needed. The latest distros of ROS 2 (Foxy and Galactic) are not supported anymore on Ubuntu 18.04. So for the bridge ROS 2 Dashing was used, but Eloquent and other distros which came before could also be used but are not tested with the blackboard.
 
-The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages a custom ROS 2 package was created with the TaskMsg message. The bridge requires some mapping rules to know how the message should be bridged. Additional custom messages can be added the same way as the TaskMsg.
+The bridge automatically bridges all the standard messages included in ROS 1 and 2, like geometry_msgs and std_msgs. For custom messages a custom ROS 2 package was created with the TaskMsg message. The bridge requires some mapping rules to know how the message should be bridged. Additional custom messages can be added the same way as the TaskMsg and is also explained in the ROS 1 bridge tutorial mentioned above.
 
+A part of the result of this project is that the bridge worked with ROS 1 and ROS 2 running on the same system, unfortunately the bridge running across multiple systems never got to work. The communication was supposed to look like this:
+Laptop (blackboard instance) <==> CoLAB Raspberry Pi (Robotinstance) <==> RobotPi (ROS 2 RobotPackage).
+The communication from the laptop to the CoLAB Pi worked great from the start, communication the other way around did not work. This was fixed using the Paramiko library for Python with which an ssh connection is established between the laptop and the CoLAB Pi.
+The communication between the CoLAB Pi and the RobotPi also did not work but this part could not be fixed in the time for the project.
+The idea was to have the ROS1 bridge running on the RobotPi, which would receive ROS 1 topics and bridge them to ROS 2 so the RobotPackage software could use those topics. The bridge never got to receive those topics so could not bridge them. The problem probably lies in the network configuration with the ROS Master (which is the laptop), but unfortunately there was not enough time to look further into this. 
 
 ### Debugging and troubleshooting
 
