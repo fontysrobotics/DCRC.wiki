@@ -49,4 +49,18 @@ Other than that, the exact position of the tags has to be put in under the X, Y 
 
 The network of UWB tags and anchors is now ready to go, on the [Software UWB](https://github.com/fontysrobotics/DCRC/wiki/Software-UWB) page more will be explained about how to use the tags in python. 
 
-[DWM1001 firmware](https://www.decawave.com/1001-license/) [user guide](https://www.decawave.com/wp-content/uploads/2019/01/DWM1001-Firmware-User-Guide-2.1.pdf) chapter 3.3
+[This video](https://www.youtube.com/watch?v=hI8EaU5nOmI&t=11s) is also a nice guide on how to set up a network
+
+# Getting new firmware on a device
+Flashing a new firmware version on a device is a little bit trickier than setting up a network, it is also not very difficult but a good guide can be difficult to find.
+
+Luckily the current team has already found this [guide](https://www.decawave.com/wp-content/uploads/2019/01/DWM1001-Firmware-User-Guide-2.1.pdf), a lot about the used devices can be found here. 
+
+This guide together with a whole lot of other information can be downloaded [here](https://www.decawave.com/1001-license/), a .ZIP file will start downloading with the firmware and all needed information in it, but keep in mind, this file is 1.8GB.
+
+If the .ZIP is unpacked, it will consists of a lot of other folders, under which the android app, some legal documentation and most importantly for us right now, info about the DWM1001, if navigated into the "DWM1001" folder a folder with which is named "Factory_FIrmware_Image" appears, remember this location, it will be needed for flashing the firmware later on.
+
+In the [user guide](https://www.decawave.com/wp-content/uploads/2019/01/DWM1001-Firmware-User-Guide-2.1.pdf), chapter 3.2.2 mentions some software that might be needed, to flash the firmware on a device we will need the "Segger J-Flash Lite" which can be downloaded via the URL in the user guide.
+If that software is installed, open J-Flash Light (make sure it says "Light"), when J-Flash Light is opened the user guide explains how to flash new firmware very detailed in chapter 3.3.
+
+The device should now have new firmware and when turned on should turn up in the unassigned devices list, if that is not the case something else has gone wrong in the device and the same user guide as before should be able to help with that.
