@@ -1,4 +1,6 @@
 ## Setting up blackboard and ROS bridge
+![Ubuntu Bionic Beaver logo](https://github.com/fontysrobotics/DCRC/blob/acae499fda3cf07f5a9074836741b6aee50dd868/Bionic_Beaver.svg  | width=100)
+
 In this part of the wiki it will be explained how to set up a laptop and a Raspberry Pi to use the blackboard and/or the ROS bridge. All the tutorials and software versions that were used are linked. Also, the biggest problems and errors that were encountered are handled in the debugging and troubleshooting below.
 
 ### Laptop
