@@ -6,3 +6,7 @@ In nature you often see hive behaviour, for instance in bee hives or ant colonie
 The blackboard is based on ROS 1 Melodic, and consists of multiple parts: the blackboardinstance, robotinstance, simulation environment and the communication between those parts. The blackboardinstance consists of a GUI, which can be seen in the picture above, and can be used to create different tasks for the robot, the tasks are communicated to the robots via topics. The robotinstances receive the tasks and calculate a taskcost, taking into account their current battery, distance to drive and if the robot is currently doing another tasks. The taskcost is sent back to the blackboard, also via topics. The blackboard waits untill it has received all the taskcosts from the robots and then assigns the task to the robot with the lowest taskcost. 
 
 The simulation environment works with the ros packages Gazebo and Rviz, the simulation can be used to test the blackboard. The original goal for this project was to create real robot on which the blackboard could run. But unfortunately this was never accomplished due to problems with the ROS bridge and the network configuration.
+
+Information about how to set up the blackboard can be found here:
+
+https://github.com/fontysrobotics/DCRC/wiki/Blackboard-Based-Distributed-Fleet-Manager
