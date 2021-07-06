@@ -4,4 +4,4 @@ The network was setup on wifi, that way it would be easier to add devices and as
 For the network the following setup was used:  
 ![Network setup robots](https://github.com/fontysrobotics/DCRC/blob/Pictures/Network%20setup%20robots.png)
 
-As seen in the picture above the blackboard, which is in this case on a laptop, needs to have a connection to the CoLAB Pi's on the robots. The CoLAB Pi's receive their own lo
+As seen in the picture above the blackboard, which is in this case on a laptop, needs to have a connection to the CoLAB Pi's on the robots. The CoLAB Pi's receive their own location from the
