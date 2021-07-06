@@ -9,6 +9,10 @@ This picture shows a few of the messages which are used by the blackboard and ot
 
 As seen in the picture above the blackboard, which is in this case on a laptop, needs to have a connection to the CoLAB Pi's on the robots. The CoLAB Pi's receive their own location from the UWB tags connected via USB. For other features, like recognizing other robots while driving, all the robots need each others location, that is why each robot sends out their location over the network. The RobotPi controlls the movement of the robot, to be able to drive the RobotPi needs the location of the robot, which is why the CoLAB Pi also sends the location of the robot to the RobotPi over Wi-Fi. 
 
+![Blackboard GUI](https://github.com/fontysrobotics/DCRC/blob/e9d1c142427ad06a04e9cee2f5d670ecafd707b4/ROS1%20blackboard.png)
+
+The GUI of the blackboard will be running on the laptop, this GUI can be seen in the picture above.
+
 When a task is added on the blackboard, it is send out over the 'newTask' topic as a TaskMsg via Wi-Fi. The TaskMsg is a custom ROS 1 message which contains the details of a task. All robots receive this message on the CoLAB Pi, which calculates a taskcost and sends this back over the 'taskCost' topic as a TaskCost message, which is also a custom ROS 1 message. The blackboard then assigns the task to a robot and updates this in the TaskMsg and sends it out again, but this time over the 'taskAssign' topic.
 
 If a task is assigned to a robot, it takes the goal out of the TaskMsg and sends this to the RobotPi over the 'executeTask' topic. The RobotPi should brigde this topic to ROS 2 and execute the task using ROS 2, which is talked more about in the ROS bridge wiki. The CoLAB Pi keeps track of the task being executed and when it is done, the CoLAB Pi updates the blackboard.
