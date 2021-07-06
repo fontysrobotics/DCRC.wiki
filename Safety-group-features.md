@@ -2,6 +2,7 @@ For the safety course of the minor the team decided to add safety group features
 
 https://github.com/fontysrobotics/DCRC/blob/Reports/Safety%20report%20DCRC%20V0003%20(Hessel%20%20Joost).docx
 
+
 https://github.com/fontysrobotics/DCRC/blob/ede999112e695fb8e5a6a2e27bd192eeb46527e5/Cyber%20Security%20Report.pdf
 
 https://github.com/fontysrobotics/DCRC/blob/ede999112e695fb8e5a6a2e27bd192eeb46527e5/Emergency%20Stop%20System.pdf
