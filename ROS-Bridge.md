@@ -28,7 +28,7 @@ Here are the mapping rules used for the TaskMsg:
 
 As can be seen the contents of the message are not different in ROS 1 and ROS 2, the biggest difference is that ROS 2 can not handle uppercase symbols in the name fields of the message. The data types are all the same.
 
-## roscore
+## Roscore
 ROS 1 works with a master, which can either be launched with roscore or when roslaunch is used to launch a package it automatically starts a roscore. The ROS_MASTER_URI needs to be set to the IP adress where the roscore is running, the bridge uses this variable to find the master. If the brigde can not find the roscore it will not work. Another important thing to note is that you should only have one roscore running in your network, multiple roscores can give unexpected behaviour.
 
 At the end of the project the ROS bridge did not work across multiple devices. On the same device the bridge worked and could bridge the blackboard messages to ROS 2. But when set up across multiple devices (laptop running the blackboard instance, the CoLAB Pi running a robotinstance and the RobotPi running the ROS 2 program to control the robot (RobotPackage)) it did not work. The ROS bridge was set up on the RobotPi but could not connect to the CoLAB Pi. The problem probably lies in the network configuration, as in that the ROS master does not know which devices are connected, but there was not enough time to examine this and fix it.
