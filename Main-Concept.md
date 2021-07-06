@@ -1,4 +1,4 @@
-In this part of the wiki the blackboard is further explained, information about how to set up the blackboard can be found here:
+In this part of the wiki how the blackboard works is further explained, information about how to set up the blackboard can be found here:
 https://github.com/fontysrobotics/DCRC/wiki/Blackboard-Based-Distributed-Fleet-Manager
 
 # Blackboard
