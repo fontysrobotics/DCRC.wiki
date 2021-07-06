@@ -1,9 +1,10 @@
 ## Setting up blackboard and ROS bridge
-![Ubuntu Bionic Beaver logo](https://github.com/fontysrobotics/DCRC/blob/acae499fda3cf07f5a9074836741b6aee50dd868/Bionic_Beaver.svg  | width=100)
+<img src="https://github.com/fontysrobotics/DCRC/blob/acae499fda3cf07f5a9074836741b6aee50dd868/Bionic_Beaver.svg" alt="Ubuntu Bionic Beaver logo" width="400" height="400">
 
 In this part of the wiki it will be explained how to set up a laptop and a Raspberry Pi to use the blackboard and/or the ROS bridge. All the tutorials and software versions that were used are linked. Also, the biggest problems and errors that were encountered are handled in the debugging and troubleshooting below.
 
 ### Laptop
+
 The blackboard was developed with ROS 1 Melodic (Python 2.7), the latest version of Ubuntu which supports Melodic is 18, later versions of Ubuntu only support ROS distros from Noetic (Python 3) and later. So to run an instance of the blackboard on a laptop, it needs to run Ubuntu Bionic Beaver (18.04.5). For this project a bootable external SSD with Ubuntu Bionic Beaver was made with this tutorial: 
 https://www.zachpfeffer.com/single-post/install-ubuntu-on-an-external-hard-drive, using a usb stick with an Ubuntu image that was created using this tutorial: 
 https://www.zachpfeffer.com/single-post/Install-Ubuntu-1604-on-a-USB-Stick-from-Windows
