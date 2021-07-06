@@ -20,3 +20,6 @@ This wiki will explain the most important parts of the prior projects to prevent
 * **Ultra Wide Band** - These pages will give more information about the Ultra Wide Band (UWB) tags and anchors and the tests that have been performed with them.
 * **Software** - These pages will give an insight into the software that was changed and/or written in this project.
 * **Vehicle Information** - This section will give information about the vehicles that were used in this project and the ones available for future testing
+
+
+For testing purposes a small holonomic vehicle was used, these vehicles are very easy to work with and the driving code is self-written as well, this makes problem-solving easier and problems that might come with more professional AGVs will be avoided in this prototyping fase.
