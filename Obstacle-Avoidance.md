@@ -1,4 +1,5 @@
 The obstacle avoidance feature was created in order to recognize if there is going to be a crash between two robots and prevent it. Because this goal is too broad, the scope was set as follows:
+
 	Two robots are facing each other and going in each other’s direction along the X axis.
 
 
