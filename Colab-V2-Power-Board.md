@@ -47,4 +47,4 @@ After this change was made to the schematic, a new PCB design was made to includ
 ![CoLAB V2.2 Power Board schematic](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2.2_PCB_Schematic.png)
 ![CoLAB V2.2 Power Board preview](https://github.com/fontysrobotics/DCRC/blob/Pictures/CoLAB_V2.2_PCB.png) 
 
-This PCB is ready to be made and the Gerber files that most manufacturers need are in the [Physical_system/PCB folder](), ordering can be done via for example [JLCPCB](https://jlcpcb.com/), here it's cheap, fast and relatively good quality.
+This PCB is ready to be made and the Gerber files that most manufacturers need are in the [Physical_system/PCB_design folder](https://github.com/fontysrobotics/DCRC/tree/main/Physical_System/PCB_design), ordering can be done via for example [JLCPCB](https://jlcpcb.com/), here it's cheap, fast and relatively good quality.
